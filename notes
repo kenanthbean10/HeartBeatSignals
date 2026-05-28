@@ -1,0 +1,8 @@
+# 1. Rebuild the image (it will compile successfully now)
+docker build -t ecg-experiment .
+
+# 2. Run the Serial Baseline (Take note of this time)
+docker run --rm ecg-experiment mpirun -np 1 ./ecg_mpi
+
+# 3. Run the Parallel Version (Watch the time drop!)
+docker run --rm ecg-experiment
